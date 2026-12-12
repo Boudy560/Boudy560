@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./github-banner.png" alt="Abdulrahman Ahmed - Developer Banner" />
+<img width="100%" src="./github-banner.png.png" alt="Abdulrahman Ahmed - Developer Banner" />
 
 <br/>
 
