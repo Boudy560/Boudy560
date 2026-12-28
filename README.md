@@ -4,7 +4,11 @@
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:09090B,50:172554,100:09090B&text=ABDULRAHMAN.AHMED&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER&descAlignY=58&descSize=15&animation=fadeIn" />
+
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:09090B,50:172554,100:09090B&text=BUILDING%20THE%20FUTURE%2C%20ONE%20LINE%20AT%20A%20TIME&fontSize=35&fontColor=FFFFFF&fontAlign=50&fontAlignY=38&desc=Building.%20Learning.%20Improving.&descAlign=50&descAlignY=58&descSize=15&animation=fadeIn"
+  width="100%"
+/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Java+Developer;Kotlin+Enthusiast;Android+Development;Problem+Solving;Building.+Learning.+Improving." />
 
